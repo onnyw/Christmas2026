@@ -1,0 +1,268 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252"><title>Christmas2025</title></head>
+<body style="color: rgb(0, 0, 255); background-image: url(angel_bg.gif);" link="#0000ff" vlink="#800080">
+<strong></strong>
+<script language="JavaScript1.2">
+/*
+Snow Effect Script
+Submitted by Altan d.o.o. (snow@altan.hr, http://www.altan.hr/snow/index.html)
+Permission granted to Dynamicdrive.com to feature script in archive
+For full source code to this script, visit http://dynamicdrive.com
+*/
+//Configure below to change URL path to the snow image
+var snowsrc="snow.gif"
+// Configure below to change number of snow to render
+var no = 10;
+var ns4up = (document.layers) ? 1 : 0; // browser sniffer
+var ie4up = (document.all) ? 1 : 0;
+var ns6up = (document.getElementById&&!document.all) ? 1 : 0;
+var dx, xp, yp; // coordinate and position variables
+var am, stx, sty; // amplitude and step variables
+var i, doc_width = 800, doc_height = 600;
+if (ns4up||ns6up) {
+doc_width = self.innerWidth;
+doc_height = self.innerHeight;
+} else if (ie4up) {
+doc_width = document.body.clientWidth;
+doc_height = document.body.clientHeight;
+}
+dx = new Array();
+xp = new Array();
+yp = new Array();
+am = new Array();
+stx = new Array();
+sty = new Array();
+for (i = 0; i < no; ++ i) { dx[i] = 0; // set coordinate variables
+xp[i] = Math.random()*(doc_width-50); // set position variables
+yp[i] = Math.random()*doc_height;
+am[i] = Math.random()*20; // set amplitude variables
+stx[i] = 0.02 + Math.random()/10; // set step variables
+sty[i] = 0.7 + Math.random(); // set step variables
+if (ns4up) { // set layers
+if (i == 0) {
+document.write("<layer name=\"dot"+ i +"\" left=\"15\" top=\"15\" visibility=\"show\"><a href=\"http://dynamicdrive.com/\"><img src='"+snowsrc+"' border=\"0\"></a></layer>");
+} else {
+document.write("<layer name=\"dot"+ i +"\" left=\"15\" top=\"15\" visibility=\"show\"><img src='"+snowsrc+"' border=\"0\"></layer>");
+}
+} else if (ie4up||ns6up) {
+if (i == 0) {
+document.write("<div id=\"dot"+ i +"\" style=\"POSITION: absolute; Z-INDEX: "+ i +"; VISIBILITY: visible; TOP: 15px; LEFT: 15px;\"><a href=\"http://dynamicdrive.com\"><img src='"+snowsrc+"' border=\"0\"></a></div>");
+} else {
+document.write("<div id=\"dot"+ i +"\" style=\"POSITION: absolute; Z-INDEX: "+ i +"; VISIBILITY: visible; TOP: 15px; LEFT: 15px;\"><img src='"+snowsrc+"' border=\"0\"></div>");
+}
+}
+}
+function snowNS() { // Netscape main animation function
+for (i = 0; i < no; ++ i) { // iterate for every dot
+yp[i] += sty[i];
+if (yp[i] > doc_height-50) {
+xp[i] = Math.random()*(doc_width-am[i]-30);
+yp[i] = 0;
+stx[i] = 0.02 + Math.random()/10;
+sty[i] = 0.7 + Math.random();
+doc_width = self.innerWidth;
+doc_height = self.innerHeight;
+}
+dx[i] += stx[i];
+document.layers["dot"+i].top = yp[i];
+document.layers["dot"+i].left = xp[i] + am[i]*Math.sin(dx[i]);
+}
+setTimeout("snowNS()", 10);
+}
+function snowIE_NS6() { // IE and NS6 main animation function
+for (i = 0; i < no; ++ i) { // iterate for every dot
+yp[i] += sty[i];
+if (yp[i] > doc_height-50) {
+xp[i] = Math.random()*(doc_width-am[i]-30);
+yp[i] = 0;
+stx[i] = 0.02 + Math.random()/10;
+sty[i] = 0.7 + Math.random();
+doc_width = ns6up?window.innerWidth : document.body.clientWidth;
+doc_height = ns6up?window.innerHeight : document.body.clientHeight;
+}
+dx[i] += stx[i];
+if (ie4up){
+document.all["dot"+i].style.pixelTop = yp[i];
+document.all["dot"+i].style.pixelLeft = xp[i] + am[i]*Math.sin(dx[i]);
+}
+else if (ns6up){
+document.getElementById("dot"+i).style.top=yp[i];
+document.getElementById("dot"+i).style.left=xp[i] + am[i]*Math.sin(dx[i]);
+} }
+setTimeout("snowIE_NS6()", 10);
+}
+if (ns4up) {
+snowNS();
+} else if (ie4up||ns6up) {
+snowIE_NS6();
+}
+</script>
+<p align="center">&nbsp;</p>
+<b><font size="7">
+<p align="center"><font color="#ff0000"><img alt="" src="images1.jpg" style="height: 47px; width: 600px;" border="0" height="47" width="285"> </font> </p>
+<p align="center"><font color="#ff0000">
+Merry Christmas 2025</font> </p>
+</font></b>
+<p align="center"></p>
+<center>
+<table border="0" cellpadding="7" cellspacing="0" width="800">
+<tbody>
+<tr>
+<td valign="center" width="33%">
+<p align="center"><img src="s1.gif" height="117" width="143"></p>
+</td>
+<td valign="center" width="33%">
+
+<p align="center"><img style="width: 500px; height: 500px;" src="bno2.gif" alt=""></p>
+
+</td>
+<td valign="center" width="33%">
+<p align="center"><img src="navit01-164x150.gif" height="123" width="134"></p>
+</td>
+</tr>
+<tr>
+<td colspan="3" valign="top"><font size="4"><br>
+<p align="center"><font color="#000000" size="6">
+</font><font color="#000000"> </font></p>
+</font></td>
+</tr>
+</tbody>
+</table>
+</center>
+<p></p>
+<p align="center">&nbsp;<img alt="" src="garland-line.gif" style="height: 34px; width: 600px;" border="0" height="77" width="600"></p>
+<p align="center"> </p>
+<p align="center"></p>
+<center>
+<table border="0" cellpadding="7" cellspacing="0" width="800">
+<tbody>
+<tr>
+
+<td valign="center" width="50%">
+<p>&nbsp;<img style="width: 500px;"  src="bno.gif" alt=""></p>
+</td>
+<td valign="center" width="50%">
+<p align="center"><font color="#008000" size="5">
+As we slowed down with our working lives, we found ourselves traveling more this year! We had visited Hong Kong, Northwestern China and Peru. We are so thankful that we live in Australia that remained fairly peaceful and we thank God every day for keeping our family safe and provided!
+
+</font></p>
+
+</td>
+</tr>
+</tbody>
+</table>
+</center>
+<p></p>
+<p align="center"></p>
+<p align="center"></p>
+<center>
+<table border="0" cellpadding="7" cellspacing="0" width="635">
+<tbody>
+<tr>
+<td valign="top" width="33%">
+<p align="center"><img src="s8.gif" height="49" width="39"></p>
+</td>
+<td valign="top" width="33%">
+<p align="center"><img src="Xmas004.gif" height="46" width="28"></p>
+</td>
+<td valign="top" width="34%">
+<p align="center"><img src="Xmas005.gif" height="49" width="45"></p>
+</td>
+</tr>
+</tbody>
+</table>
+</center>
+<p></p>
+<p align="center"></p>
+<p align="center">
+</p>
+<center>
+
+<table border="0" cellpadding="7" cellspacing="0" width="800">
+<tbody>
+<tr>
+<td valign="center" width="50%">
+<p align="center"><font color="#800000" size="5">
+<br>
+On continued to work part-time for C&MA and also volunteered as a Religious Instructor. He also kept himself busy playing tennis, ping pong and pickleball. He recently joined a local Ukulele group to perform in various senior homes occasionally. In Mar, we went to Hong Kong in order to renew On’s Hong Kong ID card. 
+<br><br>
+
+We then joined a tour to travel to Xinjiang and Gansu, the northwestern part of China. It was an eye opening experience to see the development and growth in China! We went to many historical places, like Urumqi, Tianchi, Turpan, Jaohe, Mt Huoyan, Mt Mingsha and Crescent Moon Spring, Mogao Grottoes, Jiayuguan, Zihabgye Rainbow Mt and Lanzhou. It was an unforgettable experience! After we came back to Hong Kong, On met up with some of his relatives whom he grew up with!
+
+<br>
+</font></p>
+</td>
+<td valign="center" width="28%">
+<p align="center"><img style="height: 500px;" src="misc.gif" alt=""></p>
+</td>
+</tr>
+</tbody>
+</table>
+<center>
+<table border="0" cellpadding="7" cellspacing="0" width="800">
+<tbody>
+<tr>
+<td>
+<p align="center"><img alt="" src="lchain.gif" style="height: 43px; width: 600px;" border="0" height="51" width="800"></p>
+<p align="center"><font size="5">
+<br>
+Brannie continued to work occasionally as a relief teacher and as a volunteer in RSPCA. In June, we visited Peru. We traveled to Lima and went to Nasca to see the mysteries Nasca lines on a plane! It was amazing! We then traveled to Cusco and saw the Incredible Historic Sanctuary of Machu Picchu!, which was in our bucket list for many years! Finally, we went to Puno and saw the Titicaca Lake!
+
+
+<br>
+<br>
+
+Both of our sons, Andre and Ryan, were doing well and continued to work full-time as a software engineer and as a graphic designer.
+
+
+</font></p>
+</td>
+</tr>
+</tbody>
+</table>
+<table border="0" cellpadding="7" cellspacing="0" width="800">
+<tbody>
+<tr>
+
+<td valign="center" width="33%">
+<p align="center"><img style="width: 300px;"   src="on.gif" alt=""></p><p align="center"></p>
+</td>
+<td valign="center" width="33%">
+<p align="center"><img style="width: 300px;"   src="fam.gif" alt=""></p><p align="center"></p>
+</td>
+<td valign="center" width="33%">
+<p align="center"><img style="width: 300px;"   src="brannie.gif" alt=""></p>
+</td>
+
+</tr>
+</tbody>
+</table>
+</center>
+<div align="center"></div>
+<div align="center"></div>
+<p align="center">
+</p>
+<p align="center"><img alt="" src="garland-line.gif" style="height: 34px; width: 600px;" border="0" height="77" width="800"></p>
+<p align="center">
+<font color="#ff0000" size="5">
+We thank God for keeping us safe and healthy! 
+<br>We pray that you will find peace and love during this Christmas Season!
+
+<br>
+<br>
+Wish you all a
+Blessed Christmas<br>
+and a Peaceful New&nbsp;Year!</font>
+</p>
+<p align="center">
+<a href="mailto:onbrannie@hotmail.com"><img alt="" src="smileface99.gif" height="65" width="56"><font size="5"><strong>On, </strong></font>
+<strong><font color="#ff0000" size="5">Brannie</font><font size="5">, </font>
+<font color="#008000" size="5">Andre </font>
+<font size="5">&amp; Ryan</font> </strong>
+<img alt="Email" src="email12.gif" border="0" height="59" width="100"></a> </p>
+<strong>
+<font size="3">
+<p align="center">Dec 2025</p>
+</font></strong></center>
+</body></html>
